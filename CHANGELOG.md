@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.2](https://github.com/vergissberlin/railwayapp-redis/compare/v0.2.1...v0.2.2) (2026-11-30)
+
+
+### Chores
+
+* **deps:** update redis docker tag to v8.12.0 ([#18](https://github.com/vergissberlin/railwayapp-redis/issues/18)) ([a8b251f](https://github.com/vergissberlin/railwayapp-redis/commit/a8b251fb71b4e494e552d90b8759c9c0f3edfc8f))
+
 ## [0.2.1](https://github.com/vergissberlin/railwayapp-redis/compare/v0.2.0...v0.2.1) (2026-10-30)
 
 
