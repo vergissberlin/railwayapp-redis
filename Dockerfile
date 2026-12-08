@@ -1,4 +1,4 @@
-FROM redis:8.12.1-alpine
+FROM redis:8.12.2-alpine
 
 EXPOSE 6379
 
